@@ -1,0 +1,18 @@
+{
+  "compilerOptions": {
+    "target": "es2022",
+    "module": "nodenext",
+    "rootDir": ".",
+    "outDir": "dist",
+    "types": ["node"],
+    "strict": true,
+    "skipLibCheck": true,
+
+    // Les imports s'écrivent en ".ts" et sont réécrits en ".js" dans dist/.
+    "rewriteRelativeImportExtensions": true,
+    // Uniquement de la syntaxe que Node sait effacer : les fichiers .ts
+    // peuvent aussi être lancés directement avec `node fichier.ts`.
+    "erasableSyntaxOnly": true,
+    "verbatimModuleSyntax": true
+  }
+}
