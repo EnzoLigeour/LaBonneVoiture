@@ -1,6 +1,6 @@
 import type { Periode } from "./Periode.ts";
 
-export class Vehicule {
+export abstract class Vehicule {
     #tarifJournalier: number;
     #disponible: boolean;
 
@@ -10,7 +10,7 @@ export class Vehicule {
     }
 
     static creer(tarifJournalier: number, disponible: boolean): Vehicule {
-        return new Vehicule(tarifJournalier, disponible);
+        throw new Error('Méthode abstraite, doit être implémentée dans les classes dérivées');
     }
 
     estDisponible(periode: Periode): true | string {
